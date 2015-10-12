@@ -3,6 +3,8 @@
 
 # Flyspeck
 
+(Links updated October 2015)
+
 
 We are pleased to announce the completion of the Flyspeck project,
 which has constructed a formal proof of the Kepler conjecture.  The
