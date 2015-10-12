@@ -36,7 +36,7 @@ svn checkout http://flyspeck.googlecode.com/svn/trunk/ flyspeck-read-only
 
 ### Verification of the Main Statements of Flyspeck ###
 
-The [following project file](../text_formalization/build/ocamlinit_hol_light.ml) goes through a typical load sequence up through the formal proof of (the weak version of) the main statement ```(chk_weak_main_statement)``` of the Kepler conjecture.  It also gives the script to load the strong version of the main statement ```(chk_strong_main_statement)``` and to import the the nonlinear inequalities ```(chk_nonlinear_inequalities)``` into a single session of HOL Light.
+The [following project file](/flyspeck/flyspeck/tree/master/text_formalization/build/ocamlinit_hol_light.ml) goes through a typical load sequence up through the formal proof of (the weak version of) the main statement ```(chk_weak_main_statement)``` of the Kepler conjecture.  It also gives the script to load the strong version of the main statement ```(chk_strong_main_statement)``` and to import the the nonlinear inequalities ```(chk_nonlinear_inequalities)``` into a single session of HOL Light.
 
 ```
 text_formalization/build/ocamlinit_hol_light.ml
@@ -44,7 +44,7 @@ text_formalization/build/ocamlinit_hol_light.ml
 
 ### Cloud Computations of Nonlinear Inequalities of Flyspeck ###
 
-The [following file](../azure/README.md) gives instructions for redoing the cloud computations of the nonlinear inequalities.  This takes about 5000 CPU hours.
+The [following file](/flyspeck/flyspeck/tree/master/azure) gives instructions for redoing the cloud computations of the nonlinear inequalities.  This takes about 5000 CPU hours.
 
 ```
 azure/README.md
@@ -52,7 +52,7 @@ azure/README.md
 
 ### Auditing the Flyspeck Project ###
 
-The [following file](../text_formalization/general/audit_formal_proof.hl) follows the outline of the publication "A Formal Proof of the Kepler Conjecture" and gives the correspondence between results stated in the publication and formalizations in the project.
+The [following file](/flyspeck/flyspeck/tree/master/text_formalization/general/audit_formal_proof.hl) follows the outline of the publication "A Formal Proof of the Kepler Conjecture" and gives the correspondence between results stated in the publication and formalizations in the project.
 
 
 ```
