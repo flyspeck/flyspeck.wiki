@@ -29,11 +29,6 @@ HOL Light, including compatible versions of OCaml and Camlp5. With some editing 
 
  Checkout the Flyspeck project from the this github repository. 
 
-```
-# Non-members may check out a read-only working copy anonymously over HTTP.
-svn checkout http://flyspeck.googlecode.com/svn/trunk/ flyspeck-read-only
-```
-
 ### Verification of the Main Statements of Flyspeck ###
 
 The [following project file](/flyspeck/flyspeck/tree/master/text_formalization/build/ocamlinit_hol_light.ml) goes through a typical load sequence up through the formal proof of (the weak version of) the main statement ```(chk_weak_main_statement)``` of the Kepler conjecture.  It also gives the script to load the strong version of the main statement ```(chk_strong_main_statement)``` and to import the the nonlinear inequalities ```(chk_nonlinear_inequalities)``` into a single session of HOL Light.
