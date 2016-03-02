@@ -21,7 +21,7 @@ _examine closely or
 in minute detail; or to scrutinize_
 The term is thus quite appropriate
 for a project intended to scrutinize the minute details of a mathematical
-proof.
+proof.  More expansively, FLYSPECK is the Formidably Long, Yet Systematic Proof by Exhaustion of the Conjecture of Kepler (as suggested by G. Lawlor).
 
 
 ## *What is a formal proof?* #
