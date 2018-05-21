@@ -11,7 +11,7 @@ The purpose of the flyspeck project is to produce a formal proof
 of the Kepler Conjecture.  This page gives some basic facts about this project.
 
 
-## *What does the name mean?* ##
+## *What does the name mean?*
 
 
 The name `flyspeck` comes from matching the pattern ```/f.*p.*k/```
@@ -24,7 +24,7 @@ for a project intended to scrutinize the minute details of a mathematical
 proof.  More expansively, FLYSPECK is the Formidably Long, Yet Systematic Proof by Exhaustion of the Conjecture of Kepler (as suggested by G. Lawlor).
 
 
-## *What is a formal proof?* #
+## *What is a formal proof?*
 
 A formal proof is understood
 in the sense of the [QED manifesto](http://www.cs.kun.nl/~freek/qed/qed.html)
@@ -34,7 +34,7 @@ To learn more about formal proofs, see
 Also see the complete [ works of John Harrison.](http://www.cl.cam.ac.uk/users/jrh/)
 
 
-## *How does a formal proof differ from a traditional mathematical proof?* ##
+## *How does a formal proof differ from a traditional mathematical proof?*
 
 
 Traditional mathematical proofs are written in a way to make them
@@ -51,7 +51,7 @@ Thus, a formal proof is less intuitive, and yet less susceptible to
 logical errors.
 
 
-## *What are the specific tools that will be used in the flyspeck project?* ##
+## *What are the specific tools that will be used in the flyspeck project?*
 
 
 All the formal proofs will be made by computer and programmed in the
@@ -66,7 +66,7 @@ The design of the proof will be based on the 1998
 (traditional-style) proof of the Kepler Conjecture by Hales and Ferguson.
 
 
-## *What is the Kepler Conjecture?*#
+## *What is the Kepler Conjecture?*
 
 The Kepler Conjecture asserts that the density of a packing of
 congruent spheres in three dimensions is never greater than
@@ -82,7 +82,7 @@ cracked in 1998.
 
 
 
-## *Why give a formal proof of the Kepler Conjecture?* ##
+## *Why give a formal proof of the Kepler Conjecture?*
 
 The proof of the Kepler Conjectures is one of the most complicated
 mathematical proofs that has ever been produced.
@@ -130,7 +130,7 @@ There is a way to proceed that more fully preserves the integrity of mathematics
 This is the way of formal proof.
 
 
-##*What is Objective CAML?*##
+## *What is Objective CAML?*
 
 
 CAML light is a functional programming language in the ML family. Tutorials on CAML can be found at the bottom of this page. The Objective CAML language was selected for this project because HOL light is written in this language.
@@ -176,7 +176,7 @@ approximation to pi is valid.  (Such a function has
 been written by Harrison.)
 
 
-## How does HOL light differ from packages such as Mathematica? ##
+## How does HOL light differ from packages such as Mathematica?
 
 In Mathematica, it is also possible to write a procedure whose input is
 n and whose output is a rational number x such that
@@ -199,18 +199,18 @@ results obtained form HOL light are much more reliable than those in
 Mathematica.
 
 
-## *What is the goal of the flyspeck project?* ##
+## *What is the goal of the flyspeck project?*
 
 
 The purpose of the flyspeck project is to produce a value of type `theorem` in HOL light that expresses the statement 'The Kepler Conjecture is true.'
 
 
-## *How large a project is the flyspeck project?*##
+## *How large a project is the flyspeck project?*
 
 The project has about 500,000 lines of code.
 
 
-## *Resources*##
+## *Resources*
 
 ### Objective CAML
 
@@ -234,7 +234,7 @@ Learn to program in Objective CAML
   * [The mathematical text of the proof.](http://xxx.lanl.gov/abs/math.MG/9811078)
  
 
-##*Books giving Geometry background*##  
+## *Books giving Geometry background*
 
 The first two books are intended for undergraduates.
 
